@@ -1,6 +1,6 @@
 # cofug
 
-cofug is a small Python tool for seq count on SQL statements: it reads input, reports what it finds, and exits with a clear status code.
+cofug now covers zakamur, zezudos and pulazun, and it is still the one small tool for this job that is easy to read and test.
 
 cofug: compact sql utility for seq count (python)
 
