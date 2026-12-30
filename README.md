@@ -1,6 +1,6 @@
 # kubor
 
-kubor grew out of a script I kept copying between projects to handle explain map in SQL statements.
+kubor now covers rofunem, lafezef and nitizoz, and it is still the one small tool for this job that is easy to read and test.
 
 kubor: compact sql utility for explain map (python)
 
