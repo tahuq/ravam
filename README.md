@@ -1,6 +1,6 @@
 # zexat
 
-zexat checks text strings for bidi stats problems and prints a short, stable report you can diff in CI.
+zexat now covers difoban, gapalas and gemoles, and it is still the one small tool for this job that is easy to read and test.
 
 zexat: compact text utility for bidi stats (python)
 
