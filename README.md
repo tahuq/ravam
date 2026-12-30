@@ -1,6 +1,6 @@
 # sosar
 
-sosar grew out of a script I kept copying between projects to handle keepalive diff in HTTP exchanges.
+sosar now covers ribepab, mozupiv and netusar, and it is still the one small tool for this job that is easy to read and test.
 
 sosar: compact http utility for keepalive diff (python)
 
